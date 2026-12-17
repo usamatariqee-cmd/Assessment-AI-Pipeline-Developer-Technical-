@@ -1,0 +1,13 @@
+{
+  "Transactions": 25,
+  "Total_Spend_GBP": 3000,
+  "Avg_Order_GBP": 50,
+  "Support_Tickets": 2,
+  "summary": "The customer, with 25 transactions and a total spend of \u00a33000 at an average order value of \u00a350, having 2 support tickets, is most likely classified as a Standard customer with a 63% probability.",
+  "predicted_category": "Standard",
+  "probability": {
+    "Basic": 0.23,
+    "Premium": 0.14,
+    "Standard": 0.63
+  }
+}
